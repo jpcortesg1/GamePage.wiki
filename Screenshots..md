@@ -6,4 +6,4 @@
 <img src="https://user-images.githubusercontent.com/68916783/160859308-baa10e53-b71e-4874-9872-0b79bcd20653.png" width="500" height="400" />
 
 # Info panel in admin panel. # 
-<img src="https://user-images.githubusercontent.com/68916783/160859295-225ad766-1b41-46a0-848b-90210b145ab8.png" width="600" height="300" />
+<img src="https://user-images.githubusercontent.com/68916783/160859295-225ad766-1b41-46a0-848b-90210b145ab8.png" width="600" height="350" />
