@@ -8,3 +8,4 @@
 <img src="https://user-images.githubusercontent.com/68916783/160738026-1cbe4ef8-7792-4dc7-9034-fa9fdfa2e045.png" width="400" height="500" /> 
 
 # 4. Diagrama de arquitectura. # 
+<img src="https://user-images.githubusercontent.com/68916783/160738364-8a3805ae-c25e-4ba3-b583-192a92c701c3.png" width="500" height="450" />
