@@ -4,7 +4,7 @@
 * We decided to have in the home view 2 columns of games. the latest games we have added and also the cheapest games in ascending order. Easy to get and to captivate the clients atention with those 2 game columns, allways up to date automatically when new games are added.
 ### 
 
-###    Code starts on line - ###  
+###    Code starts on line - 44 from home index.blade.php ###  
 
 # comment secction. # 
 
@@ -21,4 +21,5 @@
 
 ### 
 
-###    Code starts on line - ###   
+###    Code starts on line - 6 from admin index.blade.php ###
+### this index admin page is only the info section of the admin panel ###    
