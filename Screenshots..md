@@ -3,4 +3,4 @@
 
 # comment secction. # 
 <img src="https://user-images.githubusercontent.com/68916783/160859307-8a727504-2b37-4fe2-9b62-030ab88f7653.png" width="450" height="300" />
-<img src="https://user-images.githubusercontent.com/68916783/160859308-baa10e53-b71e-4874-9872-0b79bcd20653.png" width="450" height="300" />
+<img src="https://user-images.githubusercontent.com/68916783/160859308-baa10e53-b71e-4874-9872-0b79bcd20653.png" width="500" height="400" />
